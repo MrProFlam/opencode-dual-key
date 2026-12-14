@@ -1,0 +1,18 @@
+# Runtime logs (may contain usage history)
+*.log
+proxy.log
+service.log
+
+# Secrets and credentials — never commit
+.env
+.env.*
+*.key
+secrets/
+data/
+
+# Generated / build artifacts
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
